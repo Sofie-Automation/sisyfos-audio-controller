@@ -37,6 +37,6 @@
         "vmix-js-utils": "patch:vmix-js-utils@npm%3A4.0.19#~/.yarn/patches/vmix-js-utils-npm-4.0.19-cfd45f1970.patch",
         "web-midi-api": "^2.2.5",
         "webmidi": "^2.5.1",
-        "ws": "^8.21.0"
+        "ws": "^8.23.1"
     }
 }
