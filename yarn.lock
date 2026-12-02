@@ -4707,15 +4707,15 @@ asn1@evs-broadcast/node-asn1:
     classnames: "npm:^2.5.1"
     css-loader: "npm:^6.9.1"
     html-webpack-plugin: "npm:^5.6.3"
-    i18next: "npm:^20.6.1"
-    i18next-browser-languagedetector: "npm:^7.2.0"
+    i18next: "npm:^27.2.10"
+    i18next-browser-languagedetector: "npm:^8.3.1"
     lodash: "npm:^4.18.1"
     nouislider: "npm:^15.7.1"
     nouislider-react: "npm:^3.4.2"
     react: "npm:^18.2.0"
     react-dom: "npm:^18.2.0"
     react-draggable: "npm:^4.4.6"
-    react-i18next: "npm:^12.2.2"
+    react-i18next: "npm:^18.0.3"
     react-redux: "npm:^9.1.2"
     react-select: "npm:^5.8.3"
     react-slider: "npm:^2.0.6"
@@ -6748,12 +6748,10 @@ asn1@evs-broadcast/node-asn1:
   languageName: node
   linkType: hard
 
-"html-parse-stringify@npm:^3.0.1":
-  version: 3.0.1
-  resolution: "html-parse-stringify@npm:3.0.1"
-  dependencies:
-    void-elements: "npm:3.1.0"
-  checksum: 10c0/159292753d48b84d216d61121054ae5a33466b3db5b446e2ffc093ac077a411a99ce6cbe0d18e55b87cf25fa3c5a86c4d8b130b9719ec9b66623259000c72c15
+"html-parse-stringify@npm:^4.0.1":
+  version: 4.0.1
+  resolution: "html-parse-stringify@npm:4.0.1"
+  checksum: 10c0/8d7267acbc8b70a50096176e28ba491af89fb31613b6a062bce4b8201b2703fd652bedfbe0db6efe90145379c89524a3319b1b58b8c96a72779b0f49e4c2c180
   languageName: node
   linkType: hard
 
@@ -6867,21 +6865,24 @@ asn1@evs-broadcast/node-asn1:
   languageName: node
   linkType: hard
 
-"i18next-browser-languagedetector@npm:^7.2.0":
-  version: 7.2.2
-  resolution: "i18next-browser-languagedetector@npm:7.2.2"
+"i18next-browser-languagedetector@npm:^8.3.1":
+  version: 8.3.1
+  resolution: "i18next-browser-languagedetector@npm:8.3.1"
   dependencies:
-    "@babel/runtime": "npm:^7.23.2"
-  checksum: 10c0/9397c137af9401ec0c556930fc395fcb9aec8fa8cff84567b545e2abfd6a9df3c137a8b96f4f5801cff75f3dac3b16002aea4d98a37ae4ac49bdf1903e65d2f4
+    "@babel/runtime": "npm:^7.29.2"
+  checksum: 10c0/ade531da53a054e5d2f35b69d104073ef3d5293c6fbf50c120639628fbc4785f3b709e21c1023f3e85ba0a4c8c5a99e6c8460d26e493bbdbca0bf1694fe91063
   languageName: node
   linkType: hard
 
-"i18next@npm:^20.6.1":
-  version: 20.6.1
-  resolution: "i18next@npm:20.6.1"
-  dependencies:
-    "@babel/runtime": "npm:^7.12.0"
-  checksum: 10c0/f34b58a2b6cfb1b3337454610878ab27e4aeba58f5a7d1f970d9c550a8239fcbd24951cb3072dab8e7bdffbdc026248681b37507665d256af177b8ca6ec7b1a8
+"i18next@npm:^27.2.10":
+  version: 27.2.10
+  resolution: "i18next@npm:27.2.10"
+  peerDependencies:
+    typescript: ^5 || ^6 || ^7
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10c0/4430d71b4011f270b4c4fb7824a2fe2f5e91ed769ff2b5e40277927dc5916479941c62f2bcf7628b787771d4e055f54fdafc349e7f639b688af5550a1557f924
   languageName: node
   linkType: hard
 
@@ -10020,21 +10021,22 @@ asn1@evs-broadcast/node-asn1:
   languageName: node
   linkType: hard
 
-"react-i18next@npm:^12.2.2":
-  version: 12.3.1
-  resolution: "react-i18next@npm:12.3.1"
+"react-i18next@npm:^18.0.3":
+  version: 18.0.3
+  resolution: "react-i18next@npm:18.0.3"
   dependencies:
-    "@babel/runtime": "npm:^7.20.6"
-    html-parse-stringify: "npm:^3.0.1"
+    html-parse-stringify: "npm:^4.0.1"
   peerDependencies:
-    i18next: ">= 19.0.0"
-    react: ">= 16.8.0"
+    "@types/react": "*"
+    i18next: ">= 27.0.1"
+    react: ">= 18.0.0"
+    typescript: ^5 || ^6 || ^7
   peerDependenciesMeta:
-    react-dom:
+    "@types/react":
       optional: true
-    react-native:
+    typescript:
       optional: true
-  checksum: 10c0/7453e6326b48f9d4b382172be90f10b59a0a3a6fbf0487cab78ffab0e15b7d0f8b44d3f1804cfc68edffa26b6551c2ea1fc98f8cf3f0f5e373eaeccc96313866
+  checksum: 10c0/69814ea0554b1aff2ef4fb105e965d9e81cfec069394bd0925004f0efbb746e498eb65988a741f9fff628ab0a9ca0c39969607837ed4370d640a51a84c34ce93
   languageName: node
   linkType: hard
 
@@ -10902,15 +10904,15 @@ asn1@evs-broadcast/node-asn1:
     "@sofie-automation/sisyfos-audio-controller-shared-lib": "workspace:*"
     "@svgr/rollup": "npm:^8.1.0"
     classnames: "npm:^2.5.1"
-    i18next: "npm:^20.6.1"
-    i18next-browser-languagedetector: "npm:^7.2.0"
+    i18next: "npm:^27.2.10"
+    i18next-browser-languagedetector: "npm:^8.3.1"
     lodash: "npm:^4.18.1"
     nouislider: "npm:^15.7.1"
     nouislider-react: "npm:^3.4.2"
     react: "npm:^18.2.0"
     react-dom: "npm:^18.2.0"
     react-draggable: "npm:^4.4.6"
-    react-i18next: "npm:^12.2.2"
+    react-i18next: "npm:^18.0.3"
     react-select: "npm:^5.8.0"
     react-slider: "npm:^2.0.6"
     rollup: "npm:^4.18.1"
@@ -12165,13 +12167,6 @@ asn1@evs-broadcast/node-asn1:
     querystring: "npm:^0.2.1"
     xpath: "npm:^0.0.34"
   checksum: 10c0/1a636971544403b668fa3a7bc764f15deea551546bbb8d0461f8e89b0d2fcc729886c3e9a281bdaf937987d60ea1ad52c7c50618f7bd179f46b76ed45233f571
-  languageName: node
-  linkType: hard
-
-"void-elements@npm:3.1.0":
-  version: 3.1.0
-  resolution: "void-elements@npm:3.1.0"
-  checksum: 10c0/0b8686f9f9aa44012e9bd5eabf287ae0cde409b9a2854c5a2335cb83920c957668ac5876e3f0d158dd424744ac411a7270e64128556b451ed3bec875ef18534d
   languageName: node
   linkType: hard
 
