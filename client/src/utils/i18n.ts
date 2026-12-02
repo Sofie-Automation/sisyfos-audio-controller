@@ -30,7 +30,7 @@ i18n.use(LanguageDetector).init({
             },
         },
     },
-    whitelist: ['en', 'nn', 'nb', 'sv'],
+    supportedLngs: ['en', 'nn', 'nb', 'sv'],
     fallbackLng: 'en',
     debug: true,
 
@@ -43,10 +43,6 @@ i18n.use(LanguageDetector).init({
     interpolation: {
         escapeValue: false, // not needed for react!!
         formatSeparator: ',',
-    },
-
-    react: {
-        wait: true,
     },
 })
 
