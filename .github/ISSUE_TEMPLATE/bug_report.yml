@@ -1,0 +1,63 @@
+name: Bug Report 🐛
+description: Use this if you've found a bug
+title: "Bug Report: [Short description of the bug]"
+labels:
+  - 🐛bug
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for considering to post a Bug Report!
+        The Bug Reports are used to raise awareness of issues in the Sofie system,
+        and to help the community to collaborate in troubleshooting and fixing them.
+
+        Before you post, be sure to read our Contribution guidelines:
+        https://sofie-automation.github.io/sofie-core/docs/for-developers/contribution-guidelines
+
+  - type: textarea
+    attributes:
+      label: About me
+      description: Tell us who / which organization you are representing, and how the Sofie team will be able to contact you.
+      placeholder: Example "This RFC is posted on behalf of the NRK."
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Observed Behavior
+      description: What happened?
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: input
+    attributes:
+      label: Version
+      description: What version of Sofie Core / Gateways / other components are you using?
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Severity / Impact
+      description: How big of an issue is this? How does this limit your operations?
+      placeholder: |
+        Examples:
+        * This is a blocker for us, we cannot use feature X until this is fixed.
+        * Not a big issue for us, but it would be nice to have this fixed.
+
+  - type: textarea
+    attributes:
+      label: Level of Involvement
+      description: Are you willing to contribute a fix for this yourself? Or are you just raising awareness?
+      placeholder: |
+        Examples:
+        * I am willing to contribute a fix for this - if I get some guidance on what might be wrong.
+        * Just raising awareness, I won't be able to contribute a fix myself.
