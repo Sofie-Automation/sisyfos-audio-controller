@@ -157,7 +157,7 @@ export class DHDMixerConnection implements MixerConnection {
         state.settings[0].mixers[
             this.mixerIndex
         ].numberOfChannelsInType.forEach(
-            async (numberOfChannels, typeIndex) => {
+            (numberOfChannels, typeIndex) => {
                 for (
                     let channelTypeIndex = 0;
                     channelTypeIndex < numberOfChannels;
